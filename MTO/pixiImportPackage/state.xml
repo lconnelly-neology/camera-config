@@ -262,9 +262,9 @@
     <discardIfNotOkToEnforce default="yes">true</discardIfNotOkToEnforce>
     <doDVLALookup default="yes">false</doDVLALookup>
     <zoneID>ZONEID</zoneID>
-    <contraventionType>CONTRAVENTION TYPE</contraventionType>
+    <contraventionType>Test Contravention</contraventionType>
     <contraventionLocation>CONTRAVENTION LOCATION</contraventionLocation>
-    <contraventionSpecFilename>CONTRAVENTION-SPEC-FILENAME.json</contraventionSpecFilename>
+    <contraventionSpecFilename>none</contraventionSpecFilename>
     <dateTimeFormat default="yes">%Id02u/%Io02d/%Iy04u %Ih02u:%Im02u:%Is02u %IXs %IZs</dateTimeFormat>
     <clipPreDuration>4</clipPreDuration>
     <clipPostDuration>4</clipPostDuration>

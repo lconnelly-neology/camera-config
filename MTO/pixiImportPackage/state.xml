@@ -1,0 +1,550 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<state>
+ <object>
+  <anpr>
+   <enabled default="yes">true</enabled>
+   <whiteonblack default="yes">false</whiteonblack>
+   <hyphens default="yes">false</hyphens>
+   <square default="yes">true</square>
+   <threshold>80</threshold>
+   <debugging default="yes">false</debugging>
+   <minPlatewidth default="yes">0</minPlatewidth>
+   <library>
+    <engine>libcardet.neoforce.GB_EU.3147.so</engine>
+   </library>
+   <secondaryOCR>
+    <enabled default="yes">true</enabled>
+    <activated default="yes">true</activated>
+   </secondaryOCR>
+  </anpr>
+  <asyncp>
+   <enabled default="yes">false</enabled>
+   <matchwindow default="yes">1000</matchwindow>
+   <source default="yes">tcp</source>
+   <baud default="yes">115200</baud>
+   <port default="yes">3821</port>
+   <binary default="yes">false</binary>
+   <payload_regex default="yes">(.*)\n</payload_regex>
+   <eventmatch_regex default="yes"/>
+   <ack_enabled default="yes">false</ack_enabled>
+   <drop_unmatched default="yes">false</drop_unmatched>
+   <max_age default="yes">20000</max_age>
+  </asyncp>
+  <cam1>
+   <numentries default="yes">3</numentries>
+   <crop>
+    <enabled>true</enabled>
+    <width>1424</width>
+    <height>800</height>
+    <horizontalOffset>-600</horizontalOffset>
+    <verticalOffset>-580</verticalOffset>
+    <scale default="yes">1</scale>
+    <cropToVehicle default="yes">true</cropToVehicle>
+    <vehicleCropPadding default="yes">32</vehicleCropPadding>
+   </crop>
+   <exposure>
+    <enabled default="yes">true</enabled>
+    <max_shutter default="yes">200</max_shutter>
+    <max_gain default="yes">22</max_gain>
+    <target default="yes">200</target>
+    <bright_cutoff default="yes">5</bright_cutoff>
+    <min_db_diff default="yes">3072</min_db_diff>
+    <single_seq_outside_trig default="yes">false</single_seq_outside_trig>
+    <use_exposure_voting default="yes">false</use_exposure_voting>
+   </exposure>
+   <jpeg>
+    <size default="yes">256</size>
+    <cropSize default="yes">128</cropSize>
+    <patchSize default="yes">10</patchSize>
+    <targetQuality default="yes">0</targetQuality>
+    <luma default="yes">false</luma>
+    <lumaGain default="yes">49</lumaGain>
+    <scale default="yes">1</scale>
+    <fixedPatch default="yes">false</fixedPatch>
+    <patchEnlargementPercent default="yes">0</patchEnlargementPercent>
+   </jpeg>
+   <overlay>
+    <enabled default="yes">true</enabled>
+    <below default="yes">false</below>
+    <text>%Iy04u-%Io02u-%Id02u %Ih02u:%Im02u:%Is02u.%Ii03u (local) | %Shs | %cls | OK to Enforce: %Ee1u | Time %ILs | GPS: (%Lcs, %LCs) %Lks</text>
+   </overlay>
+   <platefinder>
+    <enabled default="yes">true</enabled>
+    <USA default="yes">false</USA>
+    <square default="yes">true</square>
+    <front default="yes">true</front>
+    <max_shutter default="yes">1000</max_shutter>
+    <min_unique_plates default="yes">10</min_unique_plates>
+    <max_plate_Samples default="yes">10</max_plate_Samples>
+    <target_plate_count default="yes">180</target_plate_count>
+    <widthcontrol default="yes">false</widthcontrol>
+    <ROIEnabled>true</ROIEnabled>
+   </platefinder>
+   <seq1/>
+   <seq2/>
+   <seq3/>
+  </cam1>
+  <cam2>
+   <numentries default="yes">1</numentries>
+   <crop>
+    <enabled>true</enabled>
+    <width>1424</width>
+    <height>800</height>
+    <horizontalOffset>-600</horizontalOffset>
+    <verticalOffset>-580</verticalOffset>
+    <scale default="yes">1</scale>
+    <cropToVehicle default="yes">true</cropToVehicle>
+    <vehicleCropPadding default="yes">32</vehicleCropPadding>
+   </crop>
+   <exposure>
+    <enabled default="yes">true</enabled>
+    <max_shutter default="yes">4000</max_shutter>
+    <max_gain default="yes">38</max_gain>
+    <target default="yes">35</target>
+   </exposure>
+   <jpeg>
+    <size default="yes">512</size>
+    <cropSize>512</cropSize>
+    <patchSize default="yes">15</patchSize>
+    <targetQuality default="yes">0</targetQuality>
+    <luma default="yes">false</luma>
+    <lumaGain default="yes">49</lumaGain>
+    <scale default="yes">1</scale>
+    <fixedPatch default="yes">false</fixedPatch>
+    <patchEnlargementPercent default="yes">0</patchEnlargementPercent>
+   </jpeg>
+   <overlay>
+    <enabled default="yes">true</enabled>
+    <below default="yes">false</below>
+    <text>%Iy04u-%Io02u-%Id02u %Ih02u:%Im02u:%Is02u.%Ii03u (local) | %Shs | %cls | OK to Enforce: %Ee1u | Time %ILs | GPS: (%Lcs, %LCs) %Lks</text>
+   </overlay>
+   <platefinder>
+    <enabled default="yes">true</enabled>
+    <USA default="yes">false</USA>
+    <square default="yes">true</square>
+    <front default="yes">true</front>
+    <max_shutter default="yes">1000</max_shutter>
+    <min_unique_plates default="yes">10</min_unique_plates>
+    <max_plate_Samples default="yes">10</max_plate_Samples>
+    <target_plate_count default="yes">180</target_plate_count>
+    <widthcontrol default="yes">false</widthcontrol>
+    <ROIEnabled>true</ROIEnabled>
+   </platefinder>
+   <seq1/>
+   <vehicleDetection>
+    <enabled default="yes">false</enabled>
+    <ROIEnabled default="yes">false</ROIEnabled>
+    <max_shutter default="yes">4000</max_shutter>
+    <confidence default="yes">70</confidence>
+    <minDetectHeight default="yes">100</minDetectHeight>
+   </vehicleDetection>
+  </cam2>
+  <classification>
+   <enabled default="yes">true</enabled>
+   <activated default="yes">true</activated>
+   <doMake default="yes">true</doMake>
+   <doColour default="yes">true</doColour>
+   <doBodytype default="yes">true</doBodytype>
+   <doWindscreen default="yes">true</doWindscreen>
+   <doJurisdiction default="yes">false</doJurisdiction>
+   <doPlateType default="yes">false</doPlateType>
+  </classification>
+  <client>
+   <platefinder default="yes">false</platefinder>
+  </client>
+  <clip>
+   <enabled>true</enabled>
+   <width>1424</width>
+   <height>800</height>
+   <skipFrames default="yes">1</skipFrames>
+   <targetBitRate>1500</targetBitRate>
+   <idrFrameInterval>3</idrFrameInterval>
+   <iFrameInterval default="yes">15</iFrameInterval>
+   <codec default="yes">h264</codec>
+   <containerType default="yes">mkv</containerType>
+  </clip>
+  <contexts>
+   <number default="yes">0</number>
+   <ctx1>
+    <offset default="yes">250</offset>
+   </ctx1>
+   <ctx2>
+    <offset default="yes">250</offset>
+   </ctx2>
+   <ctx3>
+    <offset default="yes">250</offset>
+   </ctx3>
+   <ctx4>
+    <offset default="yes">250</offset>
+   </ctx4>
+   <ctx5>
+    <offset default="yes">250</offset>
+   </ctx5>
+   <ctx6>
+    <offset default="yes">250</offset>
+   </ctx6>
+   <ctx7>
+    <offset default="yes">250</offset>
+   </ctx7>
+   <ctx8>
+    <offset default="yes">250</offset>
+   </ctx8>
+  </contexts>
+  <dayNightMode>
+   <enabled default="yes">false</enabled>
+   <upperLimit default="yes">100</upperLimit>
+   <lowerLimit default="yes">4</lowerLimit>
+   <dayTime>00:00Z</dayTime>
+   <nightTime>00:00Z</nightTime>
+   <dayPriority default="yes">true</dayPriority>
+   <dayAction default="yes"/>
+   <nightAction default="yes"/>
+  </dayNightMode>
+  <dbmatcher>
+   <enabled default="yes">false</enabled>
+   <forward_on_match default="yes">false</forward_on_match>
+   <forward_on_nomatch default="yes">false</forward_on_nomatch>
+   <plates_filename default="yes">plates.db</plates_filename>
+   <auto_update_enabled default="yes">false</auto_update_enabled>
+   <auto_update_time>03:00Z</auto_update_time>
+   <auto_update_url default="yes"/>
+  </dbmatcher>
+  <diagnostics>
+   <displayExceptions default="yes">false</displayExceptions>
+   <monitorFilesystem default="yes">false</monitorFilesystem>
+   <diagnosticPeriodLength default="yes">180</diagnosticPeriodLength>
+  </diagnostics>
+  <dvla>
+   <url default="yes">https://driver-vehicle-licensing.api.gov.uk/vehicle-enquiry/v1/vehicles</url>
+   <token default="yes"/>
+   <ttl default="yes">720</ttl>
+   <activeconnections default="yes">3</activeconnections>
+   <cachedconnections default="yes">5</cachedconnections>
+   <timeout default="yes">10000</timeout>
+   <attempts default="yes">3</attempts>
+   <throttle default="yes">2000</throttle>
+  </dvla>
+  <enforcement>
+   <enabled>true</enabled>
+   <ntpNotSynced>false</ntpNotSynced>
+   <ntpFalseTicker>false</ntpFalseTicker>
+   <GPSLostLock>false</GPSLostLock>
+   <SecondClockOffset>true</SecondClockOffset>
+   <cteUKSyncOverdue>true</cteUKSyncOverdue>
+   <Client_Connected default="yes">false</Client_Connected>
+   <ConfigChanged default="yes">false</ConfigChanged>
+   <PIXIConnected default="yes">false</PIXIConnected>
+   <ViewfinderConnected default="yes">false</ViewfinderConnected>
+   <HWTamper default="yes">true</HWTamper>
+   <SWTamper>true</SWTamper>
+   <NetIfUp_eth0 default="yes">false</NetIfUp_eth0>
+   <UserLogin default="yes">false</UserLogin>
+   <ExcessFailedLogins>true</ExcessFailedLogins>
+   <ntpTimeOffset default="yes">false</ntpTimeOffset>
+   <cpuTempRange>true</cpuTempRange>
+   <IlluminatorFault default="yes">false</IlluminatorFault>
+   <KekExpired>true</KekExpired>
+   <KekUnavailable>true</KekUnavailable>
+   <EnforcementScheduleInvalid default="yes">false</EnforcementScheduleInvalid>
+  </enforcement>
+  <filelog>
+   <enabled default="yes">false</enabled>
+   <lineFilePrint default="yes">true</lineFilePrint>
+   <timePrint default="yes">true</timePrint>
+  </filelog>
+  <filters>
+   <selected>cte_uk</selected>
+   <cte_uk>
+    <enabled>true</enabled>
+    <deliverNonContravention default="yes">false</deliverNonContravention>
+    <anonymizeNonContravention default="yes">false</anonymizeNonContravention>
+    <enableSchedule>false</enableSchedule>
+    <discardIfNotOkToEnforce default="yes">true</discardIfNotOkToEnforce>
+    <doDVLALookup default="yes">false</doDVLALookup>
+    <zoneID>ZONEID</zoneID>
+    <contraventionType>CONTRAVENTION TYPE</contraventionType>
+    <contraventionLocation>CONTRAVENTION LOCATION</contraventionLocation>
+    <contraventionSpecFilename>CONTRAVENTION-SPEC-FILENAME.json</contraventionSpecFilename>
+    <dateTimeFormat default="yes">%Id02u/%Io02d/%Iy04u %Ih02u:%Im02u:%Is02u %IXs %IZs</dateTimeFormat>
+    <clipPreDuration>4</clipPreDuration>
+    <clipPostDuration>4</clipPostDuration>
+    <clipMinFrameRate default="yes">5</clipMinFrameRate>
+    <clipScale default="yes">0.375</clipScale>
+    <dvla>
+     <url>https://10.100.0.2:8080/mt-device-operation-web/deviceOperation/vehicleLookup</url>
+     <ttl default="yes">720</ttl>
+     <timeout default="yes">10000</timeout>
+     <attempts default="yes">3</attempts>
+    </dvla>
+    <fileUpdateManager>
+     <refreshSchedule default="yes">0 3 * * *</refreshSchedule>
+     <refreshOnStart>true</refreshOnStart>
+     <indexURL>https://10.100.0.2:8080/mt-device-operation-web/deviceOperation/metadataFile</indexURL>
+     <baseURL>https://10.100.0.2:8080/mt-device-operation-web/deviceOperation/scheduleFile</baseURL>
+    </fileUpdateManager>
+    <logManager>
+     <autoPushSchedule default="yes">30 03 * * *</autoPushSchedule>
+    </logManager>
+    <timeMonitor>
+     <enabled default="yes">true</enabled>
+     <allowedOffset default="yes">9</allowedOffset>
+     <allowedSyncOverdueDays default="yes">14</allowedSyncOverdueDays>
+    </timeMonitor>
+   </cte_uk>
+  </filters>
+  <fusion>
+   <selector default="yes">1</selector>
+   <distance default="yes">1400</distance>
+   <early default="yes">false</early>
+   <duplicate_level default="yes">60</duplicate_level>
+   <gap default="yes">700</gap>
+   <max_age default="yes">2000</max_age>
+   <forget_age default="yes">4500</forget_age>
+   <repeat>false</repeat>
+   <repeat_on_trigger default="yes">true</repeat_on_trigger>
+   <single_read_on_trigger default="yes">false</single_read_on_trigger>
+   <single_read_per_vehicle default="yes">true</single_read_per_vehicle>
+   <deliver_noreads default="yes">true</deliver_noreads>
+   <outoftrigger default="yes">false</outoftrigger>
+   <persistentEventId default="yes">false</persistentEventId>
+   <vehicleDetectTimeout default="yes">2147483647</vehicleDetectTimeout>
+   <filter_no_direction default="yes">false</filter_no_direction>
+   <merge_spacially default="yes">false</merge_spacially>
+   <direction_labels>
+    <away default="yes">AWAY</away>
+    <toward default="yes">TOWARD</toward>
+    <notset default="yes">NOTSET</notset>
+   </direction_labels>
+  </fusion>
+  <groundtruth>
+   <savePatches default="yes">true</savePatches>
+   <saveNormalisedPatches default="yes">true</saveNormalisedPatches>
+   <saveEventCSV default="yes">true</saveEventCSV>
+   <saveEventXML default="yes">true</saveEventXML>
+   <saveOverviews default="yes">true</saveOverviews>
+   <saveIRVideo default="yes">true</saveIRVideo>
+   <saveVisVideo default="yes">false</saveVisVideo>
+   <maxVideoBetweenEvents default="yes">0</maxVideoBetweenEvents>
+   <savePlatefinder default="yes">false</savePlatefinder>
+   <saveAnalysisImages default="yes">true</saveAnalysisImages>
+   <dualChannel default="yes">true</dualChannel>
+   <dualChannelMismatchesOnly default="yes">false</dualChannelMismatchesOnly>
+   <hazardOnly default="yes">false</hazardOnly>
+   <noreadsOnly default="yes">false</noreadsOnly>
+   <highFramerate default="yes">false</highFramerate>
+   <videoSequence default="yes">1</videoSequence>
+   <numEvents default="yes">250</numEvents>
+   <maxDuration default="yes">125</maxDuration>
+   <numLanes default="yes">0</numLanes>
+   <directory default="yes">127.0.0.1</directory>
+   <source default="yes">secondaryOCR</source>
+   <useLocaltime default="yes">true</useLocaltime>
+   <scheduledRecordingEnabled default="yes">false</scheduledRecordingEnabled>
+   <scheduledRecordingTime default="yes">02:00</scheduledRecordingTime>
+   <videoFormat default="yes">jpeg</videoFormat>
+  </groundtruth>
+  <hwMonitor>
+   <maxCpuTemp default="yes">90</maxCpuTemp>
+   <minCpuTemp default="yes">-20</minCpuTemp>
+  </hwMonitor>
+  <ifo>
+   <enabled default="yes">false</enabled>
+   <directory default="yes">/tmp</directory>
+   <timeBasedDir default="yes">false</timeBasedDir>
+   <cam1>
+    <enabled default="yes">false</enabled>
+    <video default="yes">true</video>
+    <pfpatch default="yes">false</pfpatch>
+    <imageEncoding default="yes">jpeg</imageEncoding>
+    <interval default="yes">1000</interval>
+   </cam1>
+   <cam2>
+    <enabled default="yes">false</enabled>
+    <video default="yes">true</video>
+    <pfpatch default="yes">false</pfpatch>
+    <imageEncoding default="yes">jpeg</imageEncoding>
+    <interval default="yes">1000</interval>
+   </cam2>
+   <postfusionReads>
+    <enabled default="yes">false</enabled>
+    <anprpatch default="yes">true</anprpatch>
+    <ir default="yes">true</ir>
+    <overview default="yes">true</overview>
+    <hwpatch default="yes">never</hwpatch>
+   </postfusionReads>
+   <prefusionReads>
+    <enabled default="yes">false</enabled>
+    <anprpatch default="yes">true</anprpatch>
+    <ir default="yes">true</ir>
+    <overview default="yes">true</overview>
+    <hwpatch default="yes">never</hwpatch>
+   </prefusionReads>
+  </ifo>
+  <ledControl>
+   <ledBanks default="yes">7</ledBanks>
+   <internalEnable default="yes">true</internalEnable>
+   <enableExternalTrigger default="yes">false</enableExternalTrigger>
+   <syncCam default="yes">0</syncCam>
+   <flashTime default="yes">1000</flashTime>
+   <doubleFlashRate default="yes">false</doubleFlashRate>
+   <invertOutput>false</invertOutput>
+   <offsetShutters default="yes">false</offsetShutters>
+  </ledControl>
+  <metadata>
+   <string_a default="yes"/>
+   <string_b default="yes"/>
+   <string_c default="yes"/>
+   <string_d default="yes"/>
+   <string_e default="yes"/>
+   <string_f default="yes"/>
+   <string_g default="yes"/>
+   <string_h default="yes"/>
+   <string_i default="yes"/>
+   <string_j default="yes"/>
+   <string_k default="yes"/>
+   <string_l default="yes"/>
+   <string_m default="yes"/>
+   <string_n default="yes"/>
+   <string_o default="yes"/>
+   <string_p default="yes"/>
+   <string_q default="yes"/>
+   <string_r default="yes"/>
+   <string_s default="yes"/>
+   <string_t default="yes"/>
+   <string_u default="yes"/>
+   <string_v default="yes"/>
+   <string_w default="yes"/>
+   <string_x default="yes"/>
+   <string_y default="yes"/>
+   <string_z default="yes"/>
+   <map_a default="yes"/>
+   <map_b default="yes"/>
+   <map_c default="yes"/>
+   <map_d default="yes"/>
+   <map_e default="yes"/>
+   <map_f default="yes"/>
+   <map_g default="yes"/>
+   <map_h default="yes"/>
+   <map_i default="yes"/>
+   <map_j default="yes"/>
+   <map_k default="yes"/>
+   <map_l default="yes"/>
+   <map_m default="yes"/>
+   <map_n default="yes"/>
+   <map_o default="yes"/>
+   <map_p default="yes"/>
+   <map_q default="yes"/>
+   <map_r default="yes"/>
+   <map_s default="yes"/>
+   <map_t default="yes"/>
+   <map_u default="yes"/>
+   <map_v default="yes"/>
+   <map_w default="yes"/>
+   <map_x default="yes"/>
+   <map_y default="yes"/>
+   <map_z default="yes"/>
+  </metadata>
+  <modules>
+   <num_acs default="yes">0</num_acs>
+   <num_bof2 default="yes">0</num_bof2>
+   <num_jtms default="yes">0</num_jtms>
+   <num_relayout default="yes">0</num_relayout>
+   <num_sap default="yes">0</num_sap>
+   <num_utmc default="yes">0</num_utmc>
+   <num_utmc12 default="yes">0</num_utmc12>
+   <num_veslite default="yes">0</num_veslite>
+   <num_webupload default="yes">0</num_webupload>
+   <num_heartbeat default="yes">0</num_heartbeat>
+  </modules>
+  <ntpMonitor>
+   <allowed_missed_polls default="yes">7</allowed_missed_polls>
+   <offset_limit default="yes">1000</offset_limit>
+  </ntpMonitor>
+  <patchoverlay>
+   <enabled default="yes">false</enabled>
+   <text default="yes">%Iy04d/%Io02d/%Id02d\_%Ih02d:%Im02d:%Is02d\n%Shs\_%Pps\_%Pc02d</text>
+  </patchoverlay>
+  <pixicontexts/>
+  <position>
+   <useGPSCoordinates default="yes">true</useGPSCoordinates>
+  </position>
+  <selector>
+   <triggersOnly default="yes">false</triggersOnly>
+   <triggerOview default="yes">false</triggerOview>
+   <queueLength default="yes">15</queueLength>
+  </selector>
+  <signatures>
+   <enabled default="yes">true</enabled>
+  </signatures>
+  <stdout>
+   <lineFilePrint default="yes">true</lineFilePrint>
+   <timePrint default="yes">true</timePrint>
+  </stdout>
+  <storage/>
+  <transformEstimatorControl>
+   <mode default="yes">Auto</mode>
+  </transformEstimatorControl>
+  <trig>
+   <simulation_mode default="yes">false</simulation_mode>
+   <latency default="yes">0</latency>
+   <open_period default="yes">250</open_period>
+   <wait_period default="yes">700</wait_period>
+   <simulated_period default="yes">1000</simulated_period>
+   <variable_period default="yes">false</variable_period>
+   <reply_with_trigger_id default="yes">false</reply_with_trigger_id>
+   <forward_all_payloads default="yes">false</forward_all_payloads>
+   <hw1>
+    <enabled default="yes">false</enabled>
+    <trigger_falling_edge default="yes">false</trigger_falling_edge>
+    <trigger_rising_edge default="yes">false</trigger_rising_edge>
+    <invert_input default="yes">true</invert_input>
+    <debounce default="yes">1</debounce>
+    <exceptionOnTransition default="yes">false</exceptionOnTransition>
+    <disable_high default="yes">false</disable_high>
+    <disable_low default="yes">false</disable_low>
+   </hw1>
+   <serial>
+    <enabled default="yes">false</enabled>
+    <baud default="yes">115200</baud>
+    <trig_regex default="yes">(.*)\n</trig_regex>
+    <heartbeat_regex default="yes">disabled</heartbeat_regex>
+   </serial>
+   <tcp>
+    <enabled>false</enabled>
+    <trig_regex default="yes">(.*)\n</trig_regex>
+    <heartbeat_regex default="yes">disabled</heartbeat_regex>
+    <ack_enabled default="yes">true</ack_enabled>
+    <ack_format_spec default="yes">%PEs</ack_format_spec>
+   </tcp>
+  </trig>
+  <vfeDB>
+   <enabled default="yes">true</enabled>
+   <store_overview_images default="yes">true</store_overview_images>
+   <store_analysis_images default="yes">true</store_analysis_images>
+   <store_patch_images default="yes">true</store_patch_images>
+   <store_context_images default="yes">true</store_context_images>
+   <store_supplementary_images default="yes">true</store_supplementary_images>
+   <max_age default="yes">20160</max_age>
+  </vfeDB>
+  <video>
+   <enabled default="yes">false</enabled>
+   <videoEncoder default="yes">0</videoEncoder>
+   <rtspPort default="yes">554</rtspPort>
+   <stream>
+    <targetBitrate default="yes">2048</targetBitrate>
+    <idrFrameInterval default="yes">15</idrFrameInterval>
+    <iFrameInterval default="yes">30</iFrameInterval>
+    <width default="yes">2848</width>
+    <height default="yes">1600</height>
+    <skipFrames default="yes">1</skipFrames>
+    <channel default="yes">1</channel>
+    <sequence default="yes">0</sequence>
+   </stream>
+  </video>
+  <viewFinder>
+   <enlargePatch default="yes">true</enlargePatch>
+   <showVehicleDetections default="yes">true</showVehicleDetections>
+   <useBMP default="yes">false</useBMP>
+  </viewFinder>
+ </object>
+</state>
